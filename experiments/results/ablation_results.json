@@ -1,0 +1,56 @@
+{
+  "stamp": "MUHAMMAD TALHA (486689) | Husnain Ishtiaq (486683) | MUHAMMAD Zeeshan Muzaffar (486680)",
+  "heuristic_ablation_30_scenarios": {
+    "with_mst_nodes": {
+      "mean": 1005.759,
+      "ci_low": 801.619,
+      "ci_high": 1209.898,
+      "margin": 204.14
+    },
+    "without_mst_nodes": {
+      "mean": 1511.828,
+      "ci_low": 1312.776,
+      "ci_high": 1710.879,
+      "margin": 199.051
+    },
+    "with_mst_memory_kb": {
+      "mean": 216.518,
+      "ci_low": 159.109,
+      "ci_high": 273.926,
+      "margin": 57.408
+    },
+    "without_mst_memory_kb": {
+      "mean": 340.47,
+      "ci_low": 281.203,
+      "ci_high": 399.737,
+      "margin": 59.267
+    },
+    "node_reduction_pct": 33.47
+  },
+  "temp_block_twist_ablation_30_runs": {
+    "blocks_on_cost": {
+      "mean": 63.667,
+      "ci_low": 54.478,
+      "ci_high": 72.855,
+      "margin": 9.188
+    },
+    "blocks_off_cost": {
+      "mean": 63.667,
+      "ci_low": 54.478,
+      "ci_high": 72.855,
+      "margin": 9.188
+    },
+    "blocks_on_closure_replans": {
+      "mean": 3.7,
+      "ci_low": 2.649,
+      "ci_high": 4.751,
+      "margin": 1.051
+    },
+    "blocks_off_closure_replans": {
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "margin": 0.0
+    }
+  }
+}

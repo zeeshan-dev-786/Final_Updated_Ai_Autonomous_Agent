@@ -1,0 +1,244 @@
+{
+  "stamp": "MUHAMMAD TALHA (486689) | Husnain Ishtiaq (486683) | MUHAMMAD Zeeshan Muzaffar (486680)",
+  "backend": "langchain_google_genai:gemini-3.5-flash",
+  "total_requests": 20,
+  "validation_disabled": {
+    "success_count": 14,
+    "runtime_crashes": 2
+  },
+  "validation_enabled": {
+    "success_count": 13,
+    "caught_invalid_before_exec": 3,
+    "runtime_crashes": 0
+  },
+  "direct_vs_llm_routing": {
+    "routing_cases": 12,
+    "direct_success_rate": 0.6667,
+    "llm_success_rate": 0.6667,
+    "avg_llm_tool_calls": 1.0,
+    "cases": [
+      {
+        "id": 1,
+        "direct_success": true,
+        "direct_cost": 253.0,
+        "llm_success": true,
+        "llm_cost": 253.0,
+        "llm_tool_calls": 1
+      },
+      {
+        "id": 2,
+        "direct_success": true,
+        "direct_cost": 162.0,
+        "llm_success": true,
+        "llm_cost": 162.0,
+        "llm_tool_calls": 1
+      },
+      {
+        "id": 3,
+        "direct_success": true,
+        "direct_cost": 327.0,
+        "llm_success": true,
+        "llm_cost": 327.0,
+        "llm_tool_calls": 1
+      },
+      {
+        "id": 6,
+        "direct_success": false,
+        "direct_cost": Infinity,
+        "llm_success": false,
+        "llm_cost": Infinity,
+        "llm_tool_calls": 1
+      },
+      {
+        "id": 7,
+        "direct_success": true,
+        "direct_cost": 206.0,
+        "llm_success": true,
+        "llm_cost": 206.0,
+        "llm_tool_calls": 1
+      },
+      {
+        "id": 8,
+        "direct_success": true,
+        "direct_cost": 190.0,
+        "llm_success": true,
+        "llm_cost": 190.0,
+        "llm_tool_calls": 1
+      },
+      {
+        "id": 9,
+        "direct_success": true,
+        "direct_cost": 162.0,
+        "llm_success": true,
+        "llm_cost": 162.0,
+        "llm_tool_calls": 1
+      },
+      {
+        "id": 11,
+        "direct_success": false,
+        "direct_cost": Infinity,
+        "llm_success": false,
+        "llm_cost": Infinity,
+        "llm_tool_calls": 1
+      },
+      {
+        "id": 12,
+        "direct_success": true,
+        "direct_cost": 216.0,
+        "llm_success": true,
+        "llm_cost": 216.0,
+        "llm_tool_calls": 1
+      },
+      {
+        "id": 15,
+        "direct_success": true,
+        "direct_cost": 410.0,
+        "llm_success": true,
+        "llm_cost": 410.0,
+        "llm_tool_calls": 1
+      },
+      {
+        "id": 18,
+        "direct_success": false,
+        "direct_cost": 253.0,
+        "llm_success": false,
+        "llm_cost": 253.0,
+        "llm_tool_calls": 1
+      },
+      {
+        "id": 20,
+        "direct_success": false,
+        "direct_cost": Infinity,
+        "llm_success": false,
+        "llm_cost": Infinity,
+        "llm_tool_calls": 1
+      }
+    ]
+  },
+  "sample_traces_sense_reason_act": [
+    [
+      {
+        "stage": "Sense",
+        "content": "Received request: 'Plan a route to deliver stop 3 first.'"
+      },
+      {
+        "stage": "Reason",
+        "Thought": "Extracted routing intent: algorithm=A*, stops=[3], avoid=none, max_cost=None.",
+        "Action": "plan_route({'algorithm': 'A*', 'stop_order': [3]})"
+      },
+      {
+        "stage": "Act / Observation",
+        "Observation": {
+          "found": true,
+          "within_budget": true,
+          "algorithm": "A*",
+          "heuristic": "mst_terrain",
+          "cost": 253.0,
+          "steps": 68,
+          "nodes_expanded": 1749,
+          "actions": [
+            [
+              -1,
+              0
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              0,
+              -1
+            ],
+            [
+              0,
+              -1
+            ],
+            [
+              0,
+              -1
+            ],
+            [
+              0,
+              -1
+            ],
+            [
+              0,
+              -1
+            ]
+          ]
+        }
+      }
+    ],
+    [
+      {
+        "stage": "Sense",
+        "content": "Received request: 'Deliver stop 4 then stop 5 using A* and avoid mud.'"
+      },
+      {
+        "stage": "Reason",
+        "Thought": "Extracted routing intent: algorithm=A*, stops=[4, 5], avoid=['mud'], max_cost=None.",
+        "Action": "plan_route({'algorithm': 'A*', 'stop_order': [4, 5], 'avoid_terrains': ['mud']})"
+      },
+      {
+        "stage": "Act / Observation",
+        "Observation": {
+          "found": false,
+          "within_budget": true,
+          "algorithm": "A*",
+          "heuristic": "mst_terrain",
+          "cost": Infinity,
+          "steps": 0,
+          "nodes_expanded": 332,
+          "actions": []
+        }
+      }
+    ],
+    [
+      {
+        "stage": "Sense",
+        "content": "Received request: 'Plan a route to deliver stop 9 first using A*.'"
+      },
+      {
+        "stage": "Reason",
+        "Thought": "Extracted routing intent: algorithm=A*, stops=[9], avoid=none, max_cost=None.",
+        "Action": "plan_route({'algorithm': 'A*', 'stop_order': [9]})"
+      },
+      {
+        "stage": "Act / Observation",
+        "Observation": "Validation rejected call: ['Stop indices [9] out of range 1..6.']"
+      }
+    ]
+  ]
+}

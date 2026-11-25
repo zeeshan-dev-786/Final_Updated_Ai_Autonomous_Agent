@@ -1,0 +1,98 @@
+{
+  "stamp": "MUHAMMAD TALHA (486689) | Husnain Ishtiaq (486683) | MUHAMMAD Zeeshan Muzaffar (486680)",
+  "instance_id": "0c94ebfd",
+  "adversary": "interceptor",
+  "adversary_depth": 4,
+  "depth_pruning_comparison": [
+    {
+      "depth": 2,
+      "minimax_nodes": 21,
+      "alpha_beta_nodes": 12,
+      "saved_pct": 42.86
+    },
+    {
+      "depth": 3,
+      "minimax_nodes": 77,
+      "alpha_beta_nodes": 29,
+      "saved_pct": 62.34
+    },
+    {
+      "depth": 4,
+      "minimax_nodes": 245,
+      "alpha_beta_nodes": 54,
+      "saved_pct": 77.96
+    }
+  ],
+  "weight_tuning": [
+    {
+      "candidate_id": 0,
+      "weights": {
+        "w_progress": 250.0,
+        "w_stop_dist": 60.0,
+        "w_rival_dist": 45.0,
+        "w_mobility": 20.0,
+        "w_terrain": 15.0
+      },
+      "wins_of_8": 0,
+      "avg_deliveries": 2.25
+    },
+    {
+      "candidate_id": 1,
+      "weights": {
+        "w_progress": 350.0,
+        "w_stop_dist": 90.0,
+        "w_rival_dist": 30.0,
+        "w_mobility": 15.0,
+        "w_terrain": 10.0
+      },
+      "wins_of_8": 1,
+      "avg_deliveries": 2.62
+    },
+    {
+      "candidate_id": 2,
+      "weights": {
+        "w_progress": 200.0,
+        "w_stop_dist": 45.0,
+        "w_rival_dist": 80.0,
+        "w_mobility": 30.0,
+        "w_terrain": 15.0
+      },
+      "wins_of_8": 0,
+      "avg_deliveries": 2.5
+    }
+  ],
+  "best_weights": {
+    "w_progress": 350.0,
+    "w_stop_dist": 90.0,
+    "w_rival_dist": 30.0,
+    "w_mobility": 15.0,
+    "w_terrain": 10.0
+  },
+  "games_summary": {
+    "n_games": 30,
+    "wins": 0,
+    "draws": 9,
+    "losses": 21,
+    "win_rate": 0.0,
+    "win_ci_95": [
+      0.0,
+      0.1135
+    ],
+    "draw_rate": 0.3,
+    "draw_ci_95": [
+      0.1666,
+      0.4788
+    ],
+    "loss_rate": 0.7,
+    "loss_ci_95": [
+      0.5212,
+      0.8334
+    ],
+    "avg_deliveries_stochastic": 2.9,
+    "avg_cost_stochastic": 231.78,
+    "avg_cost_deterministic": 237.13,
+    "extra_cost_due_to_slip": -5.35,
+    "avg_replans_per_game": 15.6,
+    "total_slips": 468
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "stamp": "MUHAMMAD TALHA (486689) | Husnain Ishtiaq (486683) | MUHAMMAD Zeeshan Muzaffar (486680)",
+  "instance_id": "0c94ebfd",
+  "n_scenarios": 30,
+  "n_stops_per_scenario": 3,
+  "configurations": {
+    "UCS:none": {
+      "n_solved": 29,
+      "cost": {
+        "mean": 180.276,
+        "ci_low": 160.642,
+        "ci_high": 199.91,
+        "margin": 19.634
+      },
+      "nodes_expanded": {
+        "mean": 2018.897,
+        "ci_low": 1815.996,
+        "ci_high": 2221.798,
+        "margin": 202.901
+      },
+      "runtime_ms": {
+        "mean": 176.522,
+        "ci_low": 152.558,
+        "ci_high": 200.487,
+        "margin": 23.965
+      },
+      "peak_memory_kb": {
+        "mean": 499.299,
+        "ci_low": 438.443,
+        "ci_high": 560.155,
+        "margin": 60.856
+      }
+    },
+    "A*:manhattan_min": {
+      "n_solved": 29,
+      "cost": {
+        "mean": 180.276,
+        "ci_low": 160.642,
+        "ci_high": 199.91,
+        "margin": 19.634
+      },
+      "nodes_expanded": {
+        "mean": 1511.828,
+        "ci_low": 1312.776,
+        "ci_high": 1710.879,
+        "margin": 199.051
+      },
+      "runtime_ms": {
+        "mean": 206.543,
+        "ci_low": 176.494,
+        "ci_high": 236.591,
+        "margin": 30.048
+      },
+      "peak_memory_kb": {
+        "mean": 339.711,
+        "ci_low": 280.549,
+        "ci_high": 398.873,
+        "margin": 59.162
+      }
+    },
+    "A*:farthest_stop": {
+      "n_solved": 29,
+      "cost": {
+        "mean": 180.276,
+        "ci_low": 160.642,
+        "ci_high": 199.91,
+        "margin": 19.634
+      },
+      "nodes_expanded": {
+        "mean": 1274.897,
+        "ci_low": 1069.893,
+        "ci_high": 1479.9,
+        "margin": 205.004
+      },
+      "runtime_ms": {
+        "mean": 172.685,
+        "ci_low": 141.429,
+        "ci_high": 203.94,
+        "margin": 31.256
+      },
+      "peak_memory_kb": {
+        "mean": 288.316,
+        "ci_low": 229.491,
+        "ci_high": 347.14,
+        "margin": 58.824
+      }
+    },
+    "A*:mst_terrain": {
+      "n_solved": 29,
+      "cost": {
+        "mean": 180.276,
+        "ci_low": 160.642,
+        "ci_high": 199.91,
+        "margin": 19.634
+      },
+      "nodes_expanded": {
+        "mean": 1005.759,
+        "ci_low": 801.619,
+        "ci_high": 1209.898,
+        "margin": 204.14
+      },
+      "runtime_ms": {
+        "mean": 202.945,
+        "ci_low": 157.23,
+        "ci_high": 248.661,
+        "margin": 45.716
+      },
+      "peak_memory_kb": {
+        "mean": 216.425,
+        "ci_low": 159.072,
+        "ci_high": 273.778,
+        "margin": 57.353
+      }
+    }
+  }
+}
