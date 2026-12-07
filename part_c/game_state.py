@@ -43,16 +43,16 @@ def get_max_actions(world: GridWorld, state: GameState) -> list[tuple[int, int]]
 
 
 def get_min_actions(world: GridWorld, state: GameState) -> list[tuple[int, int]]:
-    """Legal cardinal moves for MIN (rival) in the reduced game."""
-    r, c = state.rival_pos
-    moves: list[tuple[int, int]] = []
-    for dr, dc in CARDINAL_DIRS:
-        nxt = (r + dr, c + dc)
-        if world.is_traversable(nxt, at_time=state.time_step):
-            moves.append((dr, dc))
-    if not moves:
-        moves.append(WAIT_ACTION)
-    return moves
+    """Legal cardinal moves for MIN (rival) in the reduced game, respecting one-way streets."""
+    actions = get_legal_actions(
+        world,
+        state.rival_pos,
+        at_time=state.time_step,
+        include_wait=False,
+    )
+    if not actions:
+        return [WAIT_ACTION]
+    return actions
 
 
 def apply_game_action(

@@ -4,7 +4,8 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-from environment.world import CARDINAL_DIRS, GridWorld
+from environment.transitions import get_legal_actions
+from environment.world import GridWorld
 
 
 @dataclass
@@ -17,14 +18,8 @@ class RivalAgent:
 
     def legal_moves(self, at_time: int | None = None) -> list[tuple[int, int]]:
         """Return legal cardinal positions the rival can move to (plus staying put)."""
-        moves: list[tuple[int, int]] = []
-        r, c = self.pos
-        for dr, dc in CARDINAL_DIRS:
-            nxt = (r + dr, c + dc)
-            if self.world.is_traversable(nxt, at_time=at_time):
-                moves.append(nxt)
-        moves.append(self.pos)
-        return moves
+        actions = get_legal_actions(self.world, self.pos, at_time=at_time, include_wait=True)
+        return [(self.pos[0] + dr, self.pos[1] + dc) for dr, dc in actions]
 
     def greedy_intercept_target(
         self,

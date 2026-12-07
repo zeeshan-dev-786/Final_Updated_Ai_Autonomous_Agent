@@ -394,8 +394,8 @@
       "steps": 47,
       "nodes_expanded": 8869,
       "max_frontier_size": 614,
-      "peak_memory_kb": 3220.48,
-      "runtime_ms": 975.655,
+      "peak_memory_kb": 3180.64,
+      "runtime_ms": 1055.992,
       "terminated_reason": "goal_reached"
     },
     "greedy_mst": {
@@ -822,8 +822,8 @@
       "steps": 51,
       "nodes_expanded": 69,
       "max_frontier_size": 72,
-      "peak_memory_kb": 13.27,
-      "runtime_ms": 16.161,
+      "peak_memory_kb": 13.77,
+      "runtime_ms": 13.396,
       "terminated_reason": "goal_reached"
     },
     "astar_heuristics": [
@@ -1220,7 +1220,7 @@
         "nodes_expanded": 6568,
         "max_frontier_size": 547,
         "peak_memory_kb": 2489.33,
-        "runtime_ms": 1400.226,
+        "runtime_ms": 1299.531,
         "terminated_reason": "goal_reached"
       },
       {
@@ -1615,8 +1615,8 @@
         "steps": 47,
         "nodes_expanded": 4162,
         "max_frontier_size": 564,
-        "peak_memory_kb": 1243.84,
-        "runtime_ms": 1761.559,
+        "peak_memory_kb": 1243.76,
+        "runtime_ms": 817.295,
         "terminated_reason": "goal_reached"
       },
       {
@@ -2011,8 +2011,8 @@
         "steps": 47,
         "nodes_expanded": 2084,
         "max_frontier_size": 382,
-        "peak_memory_kb": 583.28,
-        "runtime_ms": 934.252,
+        "peak_memory_kb": 583.39,
+        "runtime_ms": 876.798,
         "terminated_reason": "goal_reached"
       },
       {
@@ -2423,8 +2423,8 @@
         "steps": 49,
         "nodes_expanded": 103,
         "max_frontier_size": 84,
-        "peak_memory_kb": 35.45,
-        "runtime_ms": 37.379,
+        "peak_memory_kb": 35.56,
+        "runtime_ms": 36.412,
         "terminated_reason": "goal_reached"
       }
     ],
@@ -2542,7 +2542,7 @@
       "nodes_expanded": 93,
       "max_frontier_size": 24,
       "peak_memory_kb": 15.98,
-      "runtime_ms": 5.452,
+      "runtime_ms": 5.144,
       "terminated_reason": "goal_reached"
     },
     {
@@ -2625,8 +2625,8 @@
       "steps": 8,
       "nodes_expanded": 133,
       "max_frontier_size": 26,
-      "peak_memory_kb": 19.66,
-      "runtime_ms": 9.297,
+      "peak_memory_kb": 19.72,
+      "runtime_ms": 7.848,
       "terminated_reason": "goal_reached"
     },
     {
@@ -2805,8 +2805,8 @@
       "steps": 20,
       "nodes_expanded": 16005,
       "max_frontier_size": 21,
-      "peak_memory_kb": 6.21,
-      "runtime_ms": 1327.684,
+      "peak_memory_kb": 7.3,
+      "runtime_ms": 1089.042,
       "terminated_reason": "goal_reached"
     },
     {
@@ -2889,8 +2889,8 @@
       "steps": 8,
       "nodes_expanded": 1122,
       "max_frontier_size": 9,
-      "peak_memory_kb": 10.08,
-      "runtime_ms": 74.611,
+      "peak_memory_kb": 10.74,
+      "runtime_ms": 72.223,
       "terminated_reason": "goal_reached"
     },
     {
@@ -2973,8 +2973,8 @@
       "steps": 8,
       "nodes_expanded": 11,
       "max_frontier_size": 10,
-      "peak_memory_kb": 1.9,
-      "runtime_ms": 0.919,
+      "peak_memory_kb": 1.96,
+      "runtime_ms": 1.118,
       "terminated_reason": "goal_reached"
     },
     {
@@ -3057,8 +3057,8 @@
       "steps": 8,
       "nodes_expanded": 45,
       "max_frontier_size": 18,
-      "peak_memory_kb": 8.22,
-      "runtime_ms": 4.659,
+      "peak_memory_kb": 8.28,
+      "runtime_ms": 5.173,
       "terminated_reason": "goal_reached"
     }
   ],
@@ -3074,8 +3074,8 @@
       "steps": 0,
       "nodes_expanded": 30000,
       "max_frontier_size": 13,
-      "peak_memory_kb": 14.52,
-      "runtime_ms": 2371.49,
+      "peak_memory_kb": 15.94,
+      "runtime_ms": 1963.126,
       "terminated_reason": "depth_or_node_limit"
     },
     "astar": {
@@ -3088,8 +3088,8 @@
       "steps": 0,
       "nodes_expanded": 300,
       "max_frontier_size": 66,
-      "peak_memory_kb": 62.45,
-      "runtime_ms": 41.188,
+      "peak_memory_kb": 62.57,
+      "runtime_ms": 36.824,
       "terminated_reason": "memory_limit"
     }
   }

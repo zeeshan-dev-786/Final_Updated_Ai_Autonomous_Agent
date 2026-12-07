@@ -89,12 +89,12 @@ class LLMDispatcher:
             try:
                 from langchain_google_genai import ChatGoogleGenerativeAI
 
-                model_name = os.getenv("GEMINI_MODEL", "gemini-3.5-flash")
+                model_name = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
                 llm = ChatGoogleGenerativeAI(
                     model=model_name,
                     temperature=0,
                     google_api_key=api_key,
-                    timeout=10,
+                    timeout=20,
                     max_retries=1,
                 )
                 self.llm_with_tools = llm.bind_tools(DISPATCHER_TOOLS)
@@ -108,6 +108,7 @@ class LLMDispatcher:
         args: dict[str, Any] = {}
         thought = ""
 
+        fallback_note = ""
         if self.llm_with_tools is not None:
             try:
                 ai_msg = self.llm_with_tools.invoke(request)
@@ -116,11 +117,14 @@ class LLMDispatcher:
                     tool_name = tc["name"]
                     args = tc["args"]
                     thought = f"LLM selected tool '{tool_name}' with args {args}."
+                else:
+                    fallback_note = "LLM returned no tool_calls; "
             except Exception as exc:
-                thought = f"LLM call failed ({exc}); falling back to structured parser."
+                fallback_note = f"LLM call failed ({type(exc).__name__}); "
 
         if not tool_name:
-            tool_name, args, thought = _parse_request_to_tool_call(request)
+            tool_name, args, parsed_thought = _parse_request_to_tool_call(request)
+            thought = f"{fallback_note}{parsed_thought}"
 
         # Validation gate
         validation_errors: list[str] = []

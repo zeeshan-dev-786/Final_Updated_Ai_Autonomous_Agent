@@ -1,14 +1,14 @@
 {
   "stamp": "MUHAMMAD TALHA (486689) | Husnain Ishtiaq (486683) | MUHAMMAD Zeeshan Muzaffar (486680)",
-  "backend": "langchain_google_genai:gemini-3.5-flash",
+  "backend": "langchain_google_genai:gemini-3.5-flash-lite",
   "total_requests": 20,
   "validation_disabled": {
-    "success_count": 14,
-    "runtime_crashes": 2
+    "success_count": 11,
+    "runtime_crashes": 6
   },
   "validation_enabled": {
     "success_count": 13,
-    "caught_invalid_before_exec": 3,
+    "caught_invalid_before_exec": 5,
     "runtime_crashes": 0
   },
   "direct_vs_llm_routing": {
@@ -102,7 +102,7 @@
         "direct_success": false,
         "direct_cost": 253.0,
         "llm_success": false,
-        "llm_cost": 253.0,
+        "llm_cost": null,
         "llm_tool_calls": 1
       },
       {
@@ -110,7 +110,7 @@
         "direct_success": false,
         "direct_cost": Infinity,
         "llm_success": false,
-        "llm_cost": Infinity,
+        "llm_cost": null,
         "llm_tool_calls": 1
       }
     ]
@@ -123,7 +123,7 @@
       },
       {
         "stage": "Reason",
-        "Thought": "Extracted routing intent: algorithm=A*, stops=[3], avoid=none, max_cost=None.",
+        "Thought": "LLM call failed (GoogleRateLimitError); Extracted routing intent: algorithm=A*, stops=[3], avoid=none, max_cost=None.",
         "Action": "plan_route({'algorithm': 'A*', 'stop_order': [3]})"
       },
       {
@@ -208,7 +208,7 @@
       },
       {
         "stage": "Reason",
-        "Thought": "Extracted routing intent: algorithm=A*, stops=[4, 5], avoid=['mud'], max_cost=None.",
+        "Thought": "LLM call failed (GoogleRateLimitError); Extracted routing intent: algorithm=A*, stops=[4, 5], avoid=['mud'], max_cost=None.",
         "Action": "plan_route({'algorithm': 'A*', 'stop_order': [4, 5], 'avoid_terrains': ['mud']})"
       },
       {
@@ -232,7 +232,7 @@
       },
       {
         "stage": "Reason",
-        "Thought": "Extracted routing intent: algorithm=A*, stops=[9], avoid=none, max_cost=None.",
+        "Thought": "LLM call failed (GoogleRateLimitError); Extracted routing intent: algorithm=A*, stops=[9], avoid=none, max_cost=None.",
         "Action": "plan_route({'algorithm': 'A*', 'stop_order': [9]})"
       },
       {

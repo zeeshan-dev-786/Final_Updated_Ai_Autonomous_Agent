@@ -33,8 +33,8 @@
         "w_mobility": 20.0,
         "w_terrain": 15.0
       },
-      "wins_of_8": 0,
-      "avg_deliveries": 2.25
+      "wins_of_8": 1,
+      "avg_deliveries": 3.0
     },
     {
       "candidate_id": 1,
@@ -46,7 +46,7 @@
         "w_terrain": 10.0
       },
       "wins_of_8": 1,
-      "avg_deliveries": 2.62
+      "avg_deliveries": 3.12
     },
     {
       "candidate_id": 2,
@@ -57,42 +57,42 @@
         "w_mobility": 30.0,
         "w_terrain": 15.0
       },
-      "wins_of_8": 0,
-      "avg_deliveries": 2.5
+      "wins_of_8": 1,
+      "avg_deliveries": 3.38
     }
   ],
   "best_weights": {
-    "w_progress": 350.0,
-    "w_stop_dist": 90.0,
-    "w_rival_dist": 30.0,
-    "w_mobility": 15.0,
-    "w_terrain": 10.0
+    "w_progress": 200.0,
+    "w_stop_dist": 45.0,
+    "w_rival_dist": 80.0,
+    "w_mobility": 30.0,
+    "w_terrain": 15.0
   },
   "games_summary": {
     "n_games": 30,
-    "wins": 0,
-    "draws": 9,
-    "losses": 21,
-    "win_rate": 0.0,
+    "wins": 2,
+    "draws": 19,
+    "losses": 9,
+    "win_rate": 0.0667,
     "win_ci_95": [
-      0.0,
-      0.1135
+      0.0185,
+      0.2132
     ],
-    "draw_rate": 0.3,
+    "draw_rate": 0.6333,
     "draw_ci_95": [
+      0.4551,
+      0.7813
+    ],
+    "loss_rate": 0.3,
+    "loss_ci_95": [
       0.1666,
       0.4788
     ],
-    "loss_rate": 0.7,
-    "loss_ci_95": [
-      0.5212,
-      0.8334
-    ],
-    "avg_deliveries_stochastic": 2.9,
-    "avg_cost_stochastic": 231.78,
-    "avg_cost_deterministic": 237.13,
-    "extra_cost_due_to_slip": -5.35,
-    "avg_replans_per_game": 15.6,
-    "total_slips": 468
+    "avg_deliveries_stochastic": 3.17,
+    "avg_cost_stochastic": 286.17,
+    "avg_cost_deterministic": 252.2,
+    "extra_cost_due_to_slip": 33.97,
+    "avg_replans_per_game": 19.47,
+    "total_slips": 584
   }
 }

@@ -3,9 +3,9 @@
   "instance_id": "0c94ebfd",
   "grid_size": 26,
   "iterations": 500,
-  "python_avg_ms": 0.406208,
-  "numpy_avg_ms": 0.049457,
-  "speedup": 8.21,
+  "python_avg_ms": 0.32587,
+  "numpy_avg_ms": 0.02646,
+  "speedup": 12.32,
   "platform": "Windows-11-10.0.22621-SP0",
   "python_version": "3.14.0",
   "numpy_version": "2.3.5"
